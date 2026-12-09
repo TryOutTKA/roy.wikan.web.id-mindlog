@@ -25,7 +25,7 @@
  */
 window.DEVLOG_CONFIG = {
   // Pilih "github" (Mode A: Zero Database) atau "d1" (Mode B: Cloudflare D1 + Worker)
-  storageMode: "github",
+  storageMode: "d1",
 
   // Identitas Situs, Tema Palet, Paginasi & Pengaturan Auto-SEO
   site: {
@@ -66,7 +66,7 @@ window.DEVLOG_CONFIG = {
 
   // Pengaturan Mode B — Opsional Cloudflare D1 + Worker
   d1: {
-    workerUrl: "",
+    workerUrl: "https://roy-wikan-web-id.mbaktutuk.workers.dev/",
   },
 
   // Pengaturan Keamanan Admin
