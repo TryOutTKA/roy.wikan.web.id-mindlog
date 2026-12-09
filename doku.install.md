@@ -1,4 +1,6 @@
 # Panduan Instalasi & Deploy — Mind Log
+ini perlu disusun ulang, memisahkan jalur murni github, murni cloudflare, dan github campur cloudflare
+
 
 Panduan ini disusun khusus agar mudah diikuti langkah demi langkah—baik oleh developer maupun pengguna umum tanpa latar belakang DevOps. Anda bebas memilih cara deploy yang paling sesuai dengan kebutuhan Anda: **100% gratis tanpa database (Mode A)** atau **memakai database Cloudflare D1 untuk statistik crawler (Mode B)**.
 
